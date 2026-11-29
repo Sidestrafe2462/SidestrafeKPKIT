@@ -112,7 +112,7 @@ V2
 {"name":"Squad/Parts/@thumbs/probeCoreCube_icon","id":1936285249,"time":134395190393351007,"size":59808,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmory/Parts/@thumbs/BD.PanelArmorTri_icon0","id":516461936,"time":134385856181634644,"size":8515,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/noseCone_icon","id":433109971,"time":134395203506255143,"size":22549,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"Squad/Parts/@thumbs/miniFuselage_icon","id":36700975,"time":134395181367431775,"size":32139,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/miniFuselage_icon","id":758265360,"time":134400346342173641,"size":32139,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmory/Parts/@thumbs/bdRadome1snubGA_icon","id":1449152206,"time":134386583483680862,"size":23239,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmory/Parts/@thumbs/missileController_icon","id":1450900853,"time":134393381257865708,"size":8504,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmory/Parts/@thumbs/missileTurretTest_icon","id":763108931,"time":134384926577107494,"size":22943,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
@@ -241,11 +241,11 @@ V2
 {"name":"BDArmory/Parts/towMissile/tex_towMissile","id":1523664377,"time":134383332896992779,"size":1649215,"width":1024,"height":1024,"mipCount":1,"readable":true,"normal":false}
 {"name":"BDArmory/Parts/weaponManager/texture","id":881142404,"time":134383332897293569,"size":69096,"width":512,"height":512,"mipCount":1,"readable":true,"normal":false}
 {"name":"KerbalPowers/Armory/Parts/@thumbs/kpaOTO76_icon1","id":260279465,"time":134395156591123988,"size":14684,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"KerbalPowers/Armory/Parts/@thumbs/kpaComet_icon","id":1992866609,"time":134395242642577793,"size":4604,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"BDArmoryExtended/Parts/@thumbs/bahaAdvSRIR_icon","id":1351029823,"time":134398721550297331,"size":6192,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"KerbalPowers/Armory/Parts/@thumbs/kpa40Mk4_icon","id":1888554035,"time":134395156529765464,"size":16012,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"KerbalPowers/Armory/Parts/@thumbs/kpaMk141Launcher_icon3","id":228852118,"time":134396275634024897,"size":7937,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"KerbalPowers/Armory/Parts/@thumbs/kpaWyrm_icon","id":1170790616,"time":134396283377611351,"size":45583,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"BDArmoryExtended/Parts/@thumbs/bahaMRARH_icon","id":1238796955,"time":134395242615468849,"size":5292,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"BDArmoryExtended/Parts/@thumbs/bahaHSRRM_icon","id":1880510414,"time":134398710177556382,"size":6866,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryAdditions/DroydCorp/Parts/@thumbs/eurorad_icon","id":1235070851,"time":134395210897719818,"size":48575,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryAdditions/DroydCorp/Parts/@thumbs/apg65_icon","id":1696385696,"time":134395272574212556,"size":35831,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmory/Textures/Mutators/IconVampire","id":220844034,"time":134395290814008055,"size":6287,"width":128,"height":128,"mipCount":1,"readable":true,"normal":false}
@@ -425,7 +425,7 @@ V2
 {"name":"BDArmoryExtended/Parts/@thumbs/bahaERIR_icon","id":1890863336,"time":134387605839314612,"size":6250,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryExtended/Parts/@thumbs/bahaERRAAM_icon0","id":305784309,"time":134384926813503326,"size":7112,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryExtended/Parts/@thumbs/bahaGMLR_icon","id":585749271,"time":134384946814069008,"size":22619,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"BDArmoryExtended/Parts/@thumbs/bahaHSRRM_icon","id":522870302,"time":134386882256934976,"size":6866,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"BDArmoryExtended/Parts/@thumbs/bahaMRARH_icon","id":581991539,"time":134398710840860000,"size":5292,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryExtended/Parts/@thumbs/bahaLRIR_icon","id":607749602,"time":134384931351766042,"size":6472,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryExtended/Parts/@thumbs/bahaHSAM_icon","id":573681244,"time":134395147731631354,"size":6935,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmory/Textures/crossedGreenSquare","id":1599322207,"time":134395290806810689,"size":18900,"width":32,"height":32,"mipCount":1,"readable":true,"normal":false}
@@ -667,7 +667,7 @@ V2
 {"name":"BDArmoryRefurbished/Missiles/Parts/@thumbs/PEWGBU53A_icon","id":1179528175,"time":134383327453217342,"size":6153,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryRefurbished/Missiles/Parts/@thumbs/PEWR-77_icon","id":1703136790,"time":134384926713077078,"size":5162,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryRefurbished/Missiles/Parts/@thumbs/PEWRGM-84_icon","id":1568419037,"time":134383327453268723,"size":4958,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"BDArmoryExtended/Parts/@thumbs/bahaAdvSRIR_icon","id":753592135,"time":134395147804588010,"size":6192,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"KerbalPowers/Armory/Parts/@thumbs/kpaComet_icon","id":1217564257,"time":134398721576831694,"size":4604,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryRefurbished/Missiles/Parts/@thumbs/THERIM-162_icon","id":704605550,"time":134386474834941810,"size":4927,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"BDArmoryRefurbished/PEW/Parts/Volnorez/Volnorez_Tex","id":1898863490,"time":134397162943814575,"size":21743,"width":256,"height":128,"mipCount":1,"readable":true,"normal":false}
 {"name":"BDArmoryRefurbished/Missiles/Parts/Firework/ExpTex4","id":1506480924,"time":134397162938780100,"size":71498,"width":256,"height":256,"mipCount":1,"readable":true,"normal":false}
@@ -1149,7 +1149,7 @@ V2
 {"name":"Squad/Parts/@thumbs/externalTankRound_icon1","id":1516776698,"time":134383293599132767,"size":48376,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/externalTankToroid_icon0","id":2021105827,"time":134383293599213013,"size":26368,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/externalTankToroid_icon1","id":1383460645,"time":134383293599317839,"size":25950,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"Squad/Parts/@thumbs/fairingSize1_icon0","id":246373470,"time":134383293599423038,"size":12173,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/fairingSize01_icon0","id":779287936,"time":134400357027370897,"size":12223,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/fireworksLauncherBig_icon","id":1801886151,"time":134383293599458157,"size":30083,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/fireworksLauncherSmall_icon","id":1923380016,"time":134383293599533102,"size":38724,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/flagPartFlat_icon3","id":552019248,"time":134387581808462147,"size":2866,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
@@ -1196,7 +1196,7 @@ V2
 {"name":"BDArmory/Parts/ArmorPlate/CarrierDeck","id":849613905,"time":134395290803879718,"size":25137,"width":256,"height":256,"mipCount":1,"readable":true,"normal":false}
 {"name":"Squad/Parts/@thumbs/Magnetometer_icon","id":987423201,"time":134383293603800186,"size":46041,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/Mark1Cockpit_icon","id":1510133291,"time":134387550544702660,"size":20490,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"Squad/Parts/@thumbs/Mark2Cockpit_icon","id":958375775,"time":134386493592187483,"size":38698,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/fairingSize0_icon0","id":1934634709,"time":134400356936528035,"size":24187,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/mediumDishAntenna_icon","id":703321750,"time":134383293603961656,"size":6746,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/microEngine.v2_icon0","id":1327812845,"time":134383293604083142,"size":34790,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/microEngine.v2_icon1","id":2082168731,"time":134383293604172810,"size":23069,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
@@ -1228,7 +1228,7 @@ V2
 {"name":"Squad/Parts/@thumbs/probeCoreHex.v2_icon","id":1740053514,"time":134383293606494782,"size":29750,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/probeCoreOcto.v2_icon","id":1221888997,"time":134386781400842097,"size":37253,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/probeCoreOcto2.v2_icon","id":1301114841,"time":134383293606660193,"size":20484,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"Squad/Parts/@thumbs/probeCoreSphere.v2_icon","id":566475578,"time":134383293606787455,"size":42281,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"OPT/Parts/@thumbs/mk2j.adaptor_icon","id":1218102676,"time":134400342205938522,"size":28261,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/probeStackLarge_icon","id":155216109,"time":134383293606903452,"size":20027,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/probeStackSmall_icon","id":1184807669,"time":134383293606943312,"size":20593,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/R8winglet_icon","id":2049775499,"time":134383293607029480,"size":20634,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
@@ -1356,7 +1356,7 @@ V2
 {"name":"Squad/Parts/FuelTank/Size3Tanks/Size3Tanks_Norm","id":1098506065,"time":134383293702480251,"size":76004,"width":1024,"height":1024,"mipCount":1,"readable":true,"normal":false}
 {"name":"Squad/Parts/FuelTank/Size3Tanks/Size3Tanks_Orange","id":77952079,"time":134383293702561122,"size":433155,"width":1024,"height":1024,"mipCount":1,"readable":true,"normal":false}
 {"name":"Squad/Parts/FuelTank/Size3Tanks/Size3Tanks_Orange_Norm","id":415124684,"time":134383293702653882,"size":989927,"width":1024,"height":1024,"mipCount":1,"readable":true,"normal":false}
-{"name":"AirplanePlus/Parts/@thumbs/fightercockpit_icon","id":1305737392,"time":134396916315251395,"size":14188,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/Mark2Cockpit_icon","id":622957263,"time":134399798767935401,"size":38698,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/Structural/mk1Parts/@thumbs/nacelleBody_icon0","id":143841733,"time":134386840402348158,"size":30294,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/Structural/mk1Parts/@thumbs/radialEngineBody_icon","id":739916010,"time":134384698558337082,"size":35691,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/Utility/Fireworks/Assets/fireworks_launcher_big 1","id":1106969222,"time":134383293736030287,"size":78121,"width":2048,"height":2048,"mipCount":1,"readable":true,"normal":false}
@@ -1560,7 +1560,7 @@ V2
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/rotor.02_icon0","id":717676305,"time":134383293883783903,"size":48253,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/rotor.02_icon1","id":1833182828,"time":134383293883825271,"size":47047,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/RotorEngine.02_icon","id":670567245,"time":134383293883858707,"size":31003,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"SquadExpansion/Serenity/Parts/@thumbs/rotoServo.00_icon0","id":2089337918,"time":134393438125199713,"size":57786,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/mk1pod.v2_icon","id":799352654,"time":134400346355997305,"size":46267,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/rotoServo.00_icon1","id":110272648,"time":134383293883926089,"size":54615,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/rotoServo.02_icon0","id":158393575,"time":134384217587723510,"size":34081,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/rotoServo.02_icon1","id":1378380494,"time":134383293883997469,"size":31616,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
@@ -1709,7 +1709,7 @@ V2
 {"name":"Squad/Parts/@thumbs/solidBooster.v2_icon","id":1754824726,"time":134396281481294211,"size":27391,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/controller1000_icon0","id":17359298,"time":134396331908054360,"size":42607,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/Serenity/Parts/@thumbs/rotor.02s_icon0","id":629905094,"time":134396273032544504,"size":40504,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
-{"name":"Squad/Parts/@thumbs/mk1pod.v2_icon","id":1708914880,"time":134396936018160737,"size":46267,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"AirplanePlus/Parts/@thumbs/fightercockpit_icon","id":1249475074,"time":134400357043289606,"size":14188,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"AdvancedKerbals/Cosmetics/Combat_shirt_text_arctic","id":2129172074,"time":134397869953603389,"size":1271609,"width":1024,"height":1024,"mipCount":1,"readable":true,"normal":false}
 {"name":"AdvancedKerbals/Cosmetics/Combat_shirt_text_desert","id":1658706768,"time":134397869953674635,"size":1116443,"width":1024,"height":1024,"mipCount":1,"readable":true,"normal":false}
 {"name":"AdvancedKerbals/Cosmetics/Combat_spacesuit_helmet_texture","id":287478579,"time":134397869953882795,"size":2755769,"width":2048,"height":2048,"mipCount":1,"readable":true,"normal":false}
@@ -1787,3 +1787,8 @@ V2
 {"name":"Squad/Parts/@thumbs/mk3CrewCabin_icon","id":1591866555,"time":134398696356038317,"size":37927,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"Squad/Parts/@thumbs/rocketNoseCone.v3_icon0","id":1768240854,"time":134398696167070892,"size":2647,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
 {"name":"SquadExpansion/MakingHistory/Parts/@thumbs/Size.1.5.Cone_icon0","id":1595463839,"time":134398696187314418,"size":25049,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/mk2Cockpit.Standard_icon","id":1276227781,"time":134398710047533879,"size":22663,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"SquadExpansion/Serenity/Parts/@thumbs/rotoServo.00_icon0","id":1482812882,"time":134399782372594173,"size":57786,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/probeCoreSphere.v2_icon","id":510032977,"time":134400339808426296,"size":42068,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"SquadExpansion/MakingHistory/Parts/@thumbs/fairingSize1p5_icon0","id":498426282,"time":134400350336963344,"size":33473,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
+{"name":"Squad/Parts/@thumbs/fairingSize1_icon0","id":1435264469,"time":134400354379088203,"size":6186,"width":256,"height":256,"mipCount":1,"readable":false,"normal":false}
